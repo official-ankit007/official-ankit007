@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="(https://cdn.stocksnap.io/img-thumbs/960w/landscape-nature_937M2QYPQP.jpg)" alt="Hi, I'm Ankit - A Web Developer in making" width="100%" />
+  <img src="https://cdn.stocksnap.io/img-thumbs/960w/landscape-nature_937M2QYPQP.jpg" alt="Hi, I'm Ankit - A Web Developer in making" width="100%" />
 </div>
 
 <br />
